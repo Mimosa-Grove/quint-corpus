@@ -15,6 +15,8 @@ quint-audit checks its verified specification set against this corpus.
 This corpus is also the reference population for any later version of the audit
 that reads the [Quint](https://quint.sh) 0.34.0 declaration kinds.
 
+[https://mimosagrove.tech](https://mimosagrove.tech/orchard/quint-corpus/)
+
 ## Layout
 
 | group | contents | entries |
